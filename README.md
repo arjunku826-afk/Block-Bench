@@ -6,7 +6,7 @@
 
 A 3D redstone circuit simulator for Minecraft Bedrock builders. Build on a 24 x 14 x 24 grid, flip levers, press buttons, watch signals move tick by tick, and script whole builds with `setblock` and `fill` commands. It runs in the browser, works with touch, and needs no install.
 
-**Play it:** https://arjunku826-afk.github.io/Block-Bench/
+**Use it:** https://arjunku826-afk.github.io/Redstone-Bench/
 
 > **Beta notice.** This is an early version. The redstone model is a simplified approximation of Minecraft, not an exact copy. Expect bugs, and please report them (see [Feedback](#feedback)).
 
